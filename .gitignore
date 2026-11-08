@@ -1,0 +1,23 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# Python 虚拟环境
+venv/
+.venv/
+
+# 环境变量和密钥
+.env
+.env.*
+
+# PyCharm 配置
+.idea/
+
+# 测试缓存
+.pytest_cache/
+
+# 日志文件
+*.log
+
+# MCP 服务配置（可能包含访问凭证）
+src/mcp_server/ticket_mcp.json
