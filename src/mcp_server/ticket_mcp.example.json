@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "12306-mcp": {
-      "transport": "streamable_http",
-      "url": "https://your-mcp-server-url/mcp"
-    }
-  }
-}
