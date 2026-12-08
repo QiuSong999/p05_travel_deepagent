@@ -10,7 +10,13 @@ load_dotenv()
 @lru_cache(maxsize=None)  # maxsize=None 表示不限制缓存大小
 def get_llm_client():
     return ChatOpenAI(
-            model="qwen3.7-flash-2026-07-15",
+            model="qwen4-35b-a3b",
             api_key=os.environ["aliQwen_api_key"],      #获取.env
             base_url="https://dashscope.aliyuncs.com/compatible-mode/v1"
         )
+
+"""
+该函数不需要设置成异步函数的原因:
+    get_llm_client() 是“造车”的（纯内存操作，同步 def 即可）；
+    真正上路跑、需要等红绿灯的是 astream()（网络 I/O，异步 async）
+"""
